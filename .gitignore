@@ -1,0 +1,15 @@
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Secrets: never commit these
+.env
+*.key
+credentials*.json
+
+# Part 2 (impact evaluation) material stays private: never commit it here
+part2/
